@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore JP - Venta de Computadores</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Cabecera / Menú de navegación -->
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">TechStore JP</span>
+        </div>
+        <nav class="links">
+            <a href="#Inicio">Inicio</a>
+            <a href="#Portafolio">Portátiles</a>
+            <a href="#Catalogos">Escritorio</a>
+            <a href="#Nosotros">Componentes</a>
+            <a href="#Contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main id="Inicio" class="hero">
+        <h1 class="hero-title">Computadores Listos para Rendir <spanc class="titulo">desde el Primer Día</span></h1>
+        <p class="hero-subtitle">Equipos seleccionados, ensamblaje limpio y asesoría según tu uso real.</p>
+
+        <div class="acciones-hero">
+            <button type="button" class="Boton">Buscar</button>
+            <a href="#Catalogos" class="Boton">Ver equipos</a>
+        </div>
+
+        <!-- Tarjetas conectadas a tus secciones -->
+        <div id="Portafolio" class="cards-container">
+            <div id="Catalogos" class="card">
+                <div class="card-header">
+                    <span class="icono">💻</span>
+                    <h3>Portátiles</h3>
+                </div>
+                <p>Equipos ligeros y confiables para estudio, trabajo remoto y movilidad diaria.</p>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <span class="icono">🖥️</span>
+                    <h3>PC de Escritorio</h3>
+                </div>
+                <p>Torres armadas para programación, diseño, edición o gaming con buen flujo de aire.</p>
+            </div>
+
+            <div id="Nosotros" class="card">
+                <div class="card-header">
+                    <span class="icono">⚡</span>
+                    <h3>RAM, SSD y Soporte</h3>
+                </div>
+                <p>Mejoras de velocidad, almacenamiento NVMe, pruebas de estabilidad y garantía clara.</p>
+            </div>
+        </div>
+
+        <!-- Bloque de contacto / cotización usando tus mismas clases -->
+        <div id="Contacto" class="cards-container">
+            <div class="card">
+                <div class="card-header">
+                    <span class="icono">🛠️</span>
+                    <h3>Cotiza Tu Equipo</h3>
+                </div>
+                <p>Dime qué programas usas, tu presupuesto y si prefieres portátil o torre para recomendarte la mejor opción.</p>
+            </div>
+        </div>
+    </main>
+
+    <button type="button" id="tema" class="Boton">Tema</button>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

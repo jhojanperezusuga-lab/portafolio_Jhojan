@@ -1,0 +1,330 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+:root {
+    --bg-body: #f8fafc;
+    --bg-nav: #ffffff;
+    --bg-tarjeta: #ffffff;
+    --bg-footer: #ccc12bf5;
+    --color-texto: #000000;
+    --color-texto-secundario: #080808;
+    --color-gris: #555555;
+    --border-color: #e2e8f0;
+    --borde-tarjeta: #cbd5e1;
+    --color-precio: #0f93c7;
+    --color-boton: #0f93c7;
+    --color-boton-hover: #0b739e;
+}
+
+/* Variables para modo oscuro */
+.oscuro {
+    --bg-body: #0b0f17;
+    --bg-nav: #111827;
+    --bg-tarjeta: #1e293b;
+    --bg-footer: #050811;
+    --color-texto: #f8fafc;
+    --color-texto-secundario: #cbd5e1;
+    --color-gris: #94a3b8;
+    --border-color: #1f2937;
+    --borde-tarjeta: #334155;
+    --color-precio: #818cf8;
+    --color-boton: #6366f1;
+    --color-boton-hover: #4f46e5;
+}
+
+body {
+    background: var(--bg-body);
+    color: var(--color-texto);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+}
+
+/* Fondo y barra del encabezado */
+.link {
+    background: var(--bg-nav);
+    padding: 16px 5%;
+    border-bottom: 1px solid var(--border-color);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.brand {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.letra-u {
+    font-size: 1.25rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-right: 4px;
+    color: #ff2a5f;
+}
+
+.letra-r {
+    font-size: 1.25rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-right: 4px;
+    color: #ffa502;
+}
+
+.letra-b {
+    font-size: 1.25rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-right: 4px;
+    color: #2ed573;
+}
+
+.letra-a {
+    font-size: 1.25rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-right: 4px;
+    color: #3b82f6;
+}
+
+.letra-n {
+    font-size: 1.25rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-right: 6px;
+    color: #9b59b6;
+}
+
+.letra-jp {
+    font-size: 1.25rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: var(--color-texto);
+}
+
+.letra-JP {
+    font-size: 1.25rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: var(--color-texto);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 26px;
+}
+
+nav a {
+    color: var(--color-texto);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.85rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding-bottom: 4px;
+    transition: color 0.25s ease;
+}
+
+nav a:hover {
+    color: var(--color-precio);
+}
+
+.nav-links a.activo {
+    color: var(--color-precio);
+}
+
+.Boton {
+    background: transparent;
+    border: 1px solid var(--color-texto);
+    color: var(--color-texto);
+    padding: 7px 16px;
+    border-radius: 80px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.Boton:hover {
+    background-color: var(--color-texto);
+    color: var(--bg-tarjeta);
+}
+
+/* Contenedor y tarjetas */
+.contenedor {
+    padding: 40px 3%;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex: 1;
+}
+
+.titulo {
+    text-align: center;
+    color: var(--color-texto-secundario);
+    margin-bottom: 40px;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 35px;
+    width: 100%;
+}
+
+.tarjeta-producto {
+    background-color: var(--bg-tarjeta);
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid var(--borde-tarjeta);
+    border-left: 4px solid var(--color-precio);
+    padding: 24px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.tarjeta-producto:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.info-producto h4 {
+    font-size: 1.2rem;
+    color: var(--color-texto);
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.info-producto p {
+    color: var(--color-gris);
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Fondo del pie de página */
+.pie-pagina {
+    background-color: var(--bg-footer);
+    border-top: 1px solid var(--border-color);
+    padding: 50px 5% 24px;
+    margin-top: 50px;
+    color: #ffffff;
+}
+
+.contenido01 {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto 30px;
+}
+
+.contenido01 h3 {
+    color: #111111;
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+.contenido01 h4 {
+    color: #1d1d1d;
+    font-size: 1rem;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.contenido01 p {
+    color: #313131;
+    font-size: 0.85rem;
+    margin-bottom: 6px;
+}
+
+.contenido01 a {
+    color: #000000;
+    text-decoration: none;
+}
+
+.contenido01 a:hover {
+    text-decoration: underline;
+}
+
+.derechos {
+    text-align: center;
+    border-top: 1px solid #000000;
+    padding-top: 20px;
+    color: #1b1b1b;
+    font-size: 0.8rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Textos del pie de página en modo oscuro */
+.oscuro .contenido01 h3 {
+    color: #ffffff;
+}
+
+.oscuro .contenido01 h4 {
+    color: #f8fafc;
+}
+
+.oscuro .contenido01 p {
+    color: #cbd5e1;
+}
+
+.oscuro .contenido01 a {
+    color: var(--color-precio);
+}
+
+.oscuro .derechos {
+    color: #94a3b8;
+    border-top: 1px solid #1f2937;
+}
+
+/* Ajustes en pantallas móviles */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .nav-links {
+        width: 100%;
+        gap: 12px 18px;
+    }
+
+    .titulo {
+        font-size: 1.55rem;
+        margin-bottom: 24px;
+    }
+
+    .contenedor {
+        padding: 28px 4%;
+    }
+
+    .productos {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 22px;
+    }
+}

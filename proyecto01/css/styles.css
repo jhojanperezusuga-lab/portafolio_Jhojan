@@ -1,0 +1,349 @@
+/* Estilos base de la página */
+body {
+    background-color: #fff;
+    color: #333;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* Barra superior de navegación */
+.navegacion {
+    background-color: #4d4d4d;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.navegacion .logo {
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 18px;
+    background-color: transparent;
+}
+
+
+.navegacion .contenedor {
+    display: flex;
+    gap: 30px;
+    margin-left: 20px;
+    font-size: 14px;
+    list-style: none;
+}
+
+.contenedor a {
+    outline: none;
+    text-decoration: none;
+    color: #ffffff;
+}
+.contenedor :hover{
+    color: #38a6ff;
+}
+
+.suscribete {
+    padding: 8px 16px;
+    border: 1px solid #000000;
+    cursor: pointer;
+    border-radius: 16px;
+}
+
+.suscribete:hover {
+    background-color: #38a6ff;
+    color: #ffffff;
+}
+
+/* Sección de artículos y galería */
+.articulos {
+    padding: 20px 35px 40px 35px;
+}
+
+.articulos h2 {
+    font-size: 26px;
+}
+
+.galeria {
+    float: right;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+}
+
+.tarjeta {
+    width: 250px;
+    padding: 18px;
+    background-color: rgb(179, 221, 238);
+    border: 1px solid #000000;
+    border-radius: 18px;
+    box-sizing: border-box;
+}
+
+.gmail {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #23262b;
+    border-radius: 8px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+.correo {
+    width: 100%;
+    display: block;
+    background-color: #666768;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 0;
+    border-radius: 20px;
+    margin: 5px 0 0 0;
+    text-align: center;
+    box-sizing: border-box;
+    font-weight: bold;
+    font-size: 13px;
+    border: none;
+    cursor: pointer;
+}
+
+.correo:hover {
+    color: #3a5f88;
+}
+
+/* Bloque principal de presentación */
+.presentacion {
+    padding-top: 5px;
+    width: 80%;
+    max-width: 900px;
+    margin: 20px 40px;
+    display: block;
+    text-align: left;
+}
+
+.texto {
+    width: 100%;
+    text-align: left;
+}
+
+.texto h1 {
+    text-align: left;
+    font-size: 38px;
+    margin-top: 10px;
+    color: #202020;
+}
+
+.imagen-principal {
+    margin: 20px 0;
+    width: 100%;
+    max-width: 600px;
+    height: 200px;
+    background-color: #292929;
+    border-radius: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: #f1f1f1;
+    transition: transform 0.25s ease;
+}
+
+.imagen-principal:hover{
+    box-shadow: 8px 4px  10px rgb(0, 0, 0);
+    transform: translateY(-6px);
+}
+.imagen-principal span {
+    font-size: 65px;
+    line-height: 1;
+    background-color: transparent;
+}
+
+.contexto {
+    width: 65%;
+    color: #555555;
+    line-height: 1.5;
+    
+}
+
+.pilares {
+    width: 65%;
+}
+
+.pilares h2 {
+    color: #1d1936;
+    line-height: 1.5;
+}
+
+.pilares p {
+    color: #000000;
+}
+
+.cita {
+    margin: 20px 0;
+    padding: 10px 20px;
+    color: #000000;
+    background-color: #bbbbbb;
+    border-radius: 5px;
+    border-left: 20px solid #535353;
+}
+
+.cita p {
+    margin: 0;
+    color: #1d1936;
+}
+
+/* Etiquetas de categorías */
+.tipos {
+    display: flex;
+    justify-content: left;
+    gap: 12px;
+    padding: 25px;
+    cursor: pointer;
+}
+
+.tipos span {
+    background-color: rgb(170, 163, 163);
+    border: 1px solid #808080;
+    color: #000000;
+    border-radius: 25px;
+    padding: 10px 18px;
+    font-size: 13px;
+    font-weight: bold;
+}
+span:hover{
+    background-color: #568ed8;
+    color: #fffcfc;
+}
+
+/* Sección de servicios */
+.servicios {
+    padding: 0 35px;
+}
+
+.servicios h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.galeria-servicios {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+.tarjeta-servicio {
+    color: #000000;
+    border: 1px solid #252525;
+    background: linear-gradient(rgb(253, 254, 255), rgb(194, 194, 194));
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 16px;
+    transition: transform 0.25s ease; 
+       
+}
+.tarjeta-servicio:hover{
+    box-shadow: 8px 4px  10px rgb(12, 12, 12);
+    transform: translateY(-6px);
+}
+
+.imagen {
+    height: 110px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    margin-bottom: 15px;
+    cursor: pointer;
+}
+#vaca{
+    background-color: #38a6ff;
+}
+
+#camion{
+    background-color: #a5290a;
+}
+#escudo{
+    background-color: #4d4d4d;
+}
+#acesoria{
+    background-color: #967d48;
+}
+
+.tarjeta-servicio strong {
+    display: block;
+    padding: 0 15px;
+    font-size: 12px;
+    color: #333;
+}
+
+.tarjeta-servicio h3 {
+    padding: 0 15px;
+    margin: 8px 0;
+    font-size: 18px;
+    color: #000000;
+}
+
+.tarjeta-servicio p {
+    padding: 0 15px;
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* Pie de página */
+.pie {
+    background-color: #5c5d5e;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 35px;
+}
+
+.pie h3 {
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.pie p {
+    font-size: 12px;
+}
+/* Estilos para las listas en columna-pie */
+.columna-pie ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.columna-pie li {
+    font-size: 14px;
+    color: #e5e7eb;
+}
+
+.columna-pie-contacto ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.columna-pie-contacto li {
+    font-size: 14px;
+    color: #e5e7eb;
+}
+
+.boton-info {
+    margin-top: 8px;
+    padding: 8px 14px;
+    background-color: #4d4d4d;
+    color: #ffffff;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+}
+
+.boton-info:hover {
+    background-color: #53a3ff;
+    transform: translateY(-3px);
+}

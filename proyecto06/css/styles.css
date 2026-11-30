@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background: #e8e8e8;
+    color: #333333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* Hoja tamaño A4 */
+.hoja {
+    display: flex;
+    width: 210mm;
+    min-height: 297mm;
+    background: #ffffff;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+}
+
+/* Columna lateral */
+.lateral {
+    width: 35%;
+    background: linear-gradient(rgb(7, 30, 59), rgba(134, 177, 252, 0.979));
+    color: #ffffff;
+    padding: 30px 25px;
+}
+
+/* Foto de perfil */
+.imagen .img {
+    display: block;
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    border: 2px solid #f6f8fc;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.imagen:hover .img {
+    transform: translateY(-10px);
+}
+
+.lateral h2 {
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin: 25px 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+    color: #ffffff;
+}
+
+.lateral ul {
+    list-style: none;
+    margin-bottom: 10px;
+}
+
+.lateral li {
+    font-size: 11px;
+    line-height: 1.6;
+    color: #e6e6f5;
+    margin-bottom: 6px;
+}
+
+.lateral li i {
+    font-style: normal;
+}
+
+/* Columna principal */
+.contenido {
+    width: 65%;
+    padding: 45px 40px;
+}
+
+.titulo {
+    margin-bottom: 25px;
+}
+
+.nombre h1 {
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #2b2b2b;
+    text-transform: uppercase;
+}
+
+.rol {
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: #3b3a8c;
+    font-weight: 600;
+    margin-top: 8px;
+    text-transform: uppercase;
+}
+
+.seccion {
+    margin-bottom: 25px;
+}
+
+.proyecto {
+    margin-bottom: 25px;
+}
+
+.contenido h2 {
+    background: linear-gradient(rgb(117, 135, 160), rgba(13, 34, 73, 0.979));
+    color: #ffffff;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 8px 14px;
+    margin: 25px 0 15px;
+    border-radius: 2px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.18);
+}
+
+.formacion-academica {
+    background: linear-gradient(rgb(117, 135, 160), rgba(13, 34, 73, 0.979));
+    color: #ffffff;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 8px 14px;
+    margin: 25px 0 15px;
+    border-radius: 2px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.18);
+}
+
+.contenido p {
+    font-size: 11.5px;
+    line-height: 1.6;
+    color: #444444;
+    margin-bottom: 12px;
+    text-align: justify;
+}
+
+.contenido h3 {
+    font-size: 13px;
+    font-weight: 700;
+    color: #2b2b2b;
+    margin: 12px 0 6px;
+}
+
+.entrada {
+    margin-bottom: 18px;
+}
+
+.meta {
+    font-size: 11px;
+    color: #3b3a8c;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.contenedor {
+    list-style: none;
+    padding-left: 14px;
+}
+
+.paginas {
+    list-style: none;
+    padding-left: 14px;
+}
+
+.especialidad {
+    list-style: none;
+    padding-left: 14px;
+}
+
+.contenedor li {
+    position: relative;
+    font-size: 11.5px;
+    line-height: 1.6;
+    color: #444444;
+    margin-bottom: 4px;
+}
+
+.paginas li {
+    position: relative;
+    font-size: 11.5px;
+    line-height: 1.6;
+    color: #444444;
+    margin-bottom: 4px;
+}
+
+.especialidad li {
+    position: relative;
+    font-size: 11.5px;
+    line-height: 1.6;
+    color: #444444;
+    margin-bottom: 4px;
+}
+
+.contenedor li::before {
+    content: "•";
+    position: absolute;
+    left: -12px;
+    color: #000000;
+    font-weight: bold;
+}
+
+.paginas li::before {
+    content: "•";
+    position: absolute;
+    left: -12px;
+    color: #000000;
+    font-weight: bold;
+}
+
+.especialidad li::before {
+    content: "•";
+    position: absolute;
+    left: -12px;
+    color: #000000;
+    font-weight: bold;
+}
+
+/* Enlaces de proyectos */
+.paginas a {
+    color: #3b3a8c;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.paginas a:hover {
+    text-decoration: underline;
+}
+
+.final {
+    width: 210mm;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 11px;
+    color: #666666;
+}
+
+/* Ajustes en pantallas móviles */
+@media (max-width: 768px) {
+    .hoja {
+        flex-direction: column;
+        width: 100%;
+        min-height: auto;
+    }
+
+    .lateral {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .contenido {
+        width: 100%;
+        padding: 25px;
+    }
+
+    .final {
+        width: 100%;
+    }
+}
