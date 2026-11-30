@@ -59,9 +59,6 @@ body {
   padding: 14px 5%;
   background: linear-gradient(180deg, var(--bg-encabezado-1), var(--bg-encabezado-2));
   border-bottom: 2px solid var(--borde-encabezado);
-  position: sticky;
-  top: 0;
-  z-index: 1000;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -247,6 +244,17 @@ h1 {
   background-color: var(--bg-etiqueta);
   border: 1px solid var(--borde-etiqueta);
   color: var(--color-etiqueta);
+}
+/* Pie de pagina */
+footer {
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+  border-top: 1px solid var(--borde-etiqueta);
+}
+
+footer p {
+  margin: 0;
 }
 
 /* Responsivo */

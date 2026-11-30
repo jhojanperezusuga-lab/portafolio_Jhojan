@@ -60,9 +60,6 @@ body {
   padding: 14px 5%;
   background: linear-gradient(180deg, var(--bg-encabezado-1), var(--bg-encabezado-2));
   border-bottom: 2px solid var(--borde-encabezado);
-  position: sticky;
-  top: 0;
-  z-index: 1000;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -254,28 +251,6 @@ body {
   object-position: center top;
   cursor: pointer;
   display: block;
-  animation: flotarMula 3s ease-in-out infinite;
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-/*ForMula: le da una duracion de 3 segundos
-el ease-in-out: es la suavidad en la que va la imagen y 
-el infinite: le da un ciclo infinito, 
-para que la imagen este en constante movimiento*/
-.foto-perfil:hover {
-  box-shadow: 0 16px 24px rgba(0, 0, 0, 0.35);
-}
-
-@keyframes flotarMula {
-  0% {
-    transform: translateY(0px);
-  }
-  50% {
-    transform: translateY(-8px);
-  }
-  100% {
-    transform: translateY(0px);
-  }
 }
 
 /* Proyectos */
