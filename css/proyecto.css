@@ -26,7 +26,7 @@
   --color-etiqueta: #334155;
 }
 
-body.oscuro {
+.oscuro {
   --bg-pagina: #0f172a;
   --color-texto: #f8fafc;
   --bg-tarjeta: #1e293b;

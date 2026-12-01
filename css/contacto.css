@@ -11,14 +11,14 @@
   --borde-tarjeta: #e2e8f0;
   --color-input-bg: #ffffff;
   --color-input-borde: #cbd5e1;
-  --color-input-focus: #41ac13;
+  --color-input-focus: #2369ff;
   --sombra-contenedor: rgba(0, 0, 0, 0.06);
   --bg-boton-1: #2b2f36;
   --bg-boton-2: #14171c;
   --borde-boton: #525866;
 }
 
-body.oscuro {
+.oscuro {
   --bg-pagina: #0f172a;
   --color-texto: #f8fafc;
   --color-texto-suave: #94a3b8;
@@ -193,7 +193,7 @@ label {
   display: block;
   margin-top: 14px;
   margin-bottom: 6px;
-  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-family: 'Times New Roman', Times, serif;
   font-weight: 600;
   font-size: 0.88rem;
 }
@@ -205,7 +205,7 @@ input {
   background-color: var(--color-input-bg);
   color: var(--color-texto);
   border-radius: 8px;
-  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-family: 'Times New Roman', Times, serif;
   font-size: 0.95rem;
   outline: none;
   transition: border-color 0.25s ease;
@@ -234,14 +234,14 @@ textarea:focus {
 }
 
 .btn-enviar {
-  margin-top: 22px;
+  margin-top: 12px;
   width: 100%;
-  padding: 12px 25px;
+  padding: 12px 10px;
   border: none;
   border-radius: 10px;
-  background-color: #41ac13;
+  background-color: #1e5fda;
   color: #ffffff;
-  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-family: 'Times New Roman', Times, serif;
   font-weight: bold;
   font-size: 1rem;
   cursor: pointer;
@@ -249,7 +249,6 @@ textarea:focus {
 }
 
 .btn-enviar:hover {
-  background-color: #348a0f;
   transform: translateY(-2px);
 }
 
